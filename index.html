@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile  Share Modal | Codehelp</title>
+    <link rel="shortcut icon" href="./assets/favicon.icon" type="image/x-icon">
+    <link rel="stylesheet" href="./style.css"/>
+    
+</head>
+<body>
+    
+        <div class="circle1"></div>
+        <div class="circle2"></div>
+
+        <div class="card">
+            <img class="root-img" src="./my.webp" alt="user"/>
+         
+            <h2 class="user-name">Md Sakib</h2>
+         
+         
+        <h3 class="text">Student , Javascript</h3>
+       
+
+         <div class="bottom-group">
+            <button onclick="openModal()" class="btn-share btn-card">
+            <i class="fa-solid fa-share"></i>
+            share my profile
+            </button>
+
+            <button class="btn-follow">Follow me</button>
+          
+         </div>
+         </div>
+       
+     
+
+       <!--modal component-->
+       <div class="Modal">
+        <div class="modal-header">
+            <h1 class="button1">Share My Profile</h1>
+            <i onclick="closeModal()" class="fa-solid fa-xmark close"></i>
+            
+        </div>
+           
+            <h3 class="text-2">Share this via</h3>
+            <div class="icon-container">
+                 <!-- <a href="#" class="icon" id="facebook">
+                <i class="fa-brands fa-facebook"></i>
+                </a>  -->
+                
+                <img class="facebook" src="./communication.png" alt="">
+                <img class="twitter" src="./twitter.png" alt="">
+                <img class="instagram" src="./instagram.png" alt="">
+                <img class="whatsapp" src="./whatsapp.png" alt="">
+                <img class="telegram" src="./telegram.png" alt="">
+
+                 <!-- <a href="#" class="icon" id="twitter">
+                <i class="fa-brands fa-twitter"></i>
+                </a>
+                 <a href="#" class="icon" id="instagram">
+                <i class="fa-brands fa-instagram"></i>
+                </a>
+                 <a href="#" class="icon" id="whatsapp">
+                <i class="fa-brands fa-whatsapp"></i>
+                </a>
+                 <a href="#" class="icon" id="telegram">
+                <i class="fa-brands fa-telegram"></i>
+                </a>  -->
+        </div>
+        
+       </div>
+
+       <!--overlay-->
+       <div class="overlay" onclick="closeModal()"></div>
+
+       <script src="https://kit.fontawesome.com/55b6e51523.js" crossorigin="anonymous"></script>
+       <script src="script.js"></script>
+    
+</body>
+</html>
